@@ -1,0 +1,7 @@
+# Telegram bot dependencies
+python-telegram-bot>=20.0
+
+# Pygame (uncomment if needed for game development)
+# pygame>=2.5.0
+# Note: Do not install both pygame and pygame-ce simultaneously
+# Choose one: pygame OR pygame-ce
